@@ -6,7 +6,7 @@ pipeline {
         stage('build') {
             steps {
                 script {
-                    echo "build succesful"
+                    echo "shivam build succesful"
                 }
             }
         }
